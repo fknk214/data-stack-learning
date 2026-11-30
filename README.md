@@ -1,0 +1,1 @@
+„Mein Lernrepo für den Data Stack: SQL (BigQuery), später Python, dbt, CI/CD.“
